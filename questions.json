@@ -1,0 +1,208 @@
+{
+  "heading": "Facts and Opinions and Bias in Text",
+  "topics": [
+    {
+      "heading": "Facts and Opinions and Bias in Text",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following is a fact?<br><p style='font-size:1.8rem;'>“Between 1850 and 1900, New Zealand’s population grew rapidly due to increased migration from Britain. Census data recorded thousands of settlers arriving each year, reshaping the economy and cultural life of the country. While some historians argue this migration brought progress, others believe it led to cultural loss for the indigenous Māori communities.”</p>"
+    ],
+    "options": [
+      { "text": "Migration led to cultural loss for Māori communities." },
+      { "text": "New Zealand’s population grew rapidly between 1850 and 1900." },
+      { "text": "Migration only brought progress to New Zealand society." },
+      { "text": "The settlers reshaped cultural life in entirely positive ways." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which statement from the passage is an opinion?<br><p style='font-size:1.8rem;'>“The rapid expansion of cities during the 20th century changed the way people lived. Skyscrapers, busy streets, and modern transport became common features of urban life. Yet city life is noisy, stressful, and far less healthy than the quieter existence of rural communities, where nature provides both peace and well-being.”</p>"
+    ],
+    "options": [
+      { "text": "Skyscrapers and busy streets became common features of urban life." },
+      { "text": "The 20th century saw the expansion of cities." },
+      { "text": "Modern transport became part of urban environments." },
+      { "text": "City life is noisy, stressful, and far less healthy than rural life." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Why is this passage biased?<br><p style='font-size:1.8rem;'>“The officials stood proudly before the cameras, announcing their so-called reforms. Yet these empty measures were nothing more than theatrical tricks designed to distract the public from their failures. Every promise echoed with dishonesty, and every speech revealed their contempt for the very people they claimed to serve.”</p>"
+    ],
+    "options": [
+      { "text": "It uses a neutral and descriptive tone throughout." },
+      { "text": "It presents both sides of the officials’ reforms fairly." },
+      { "text": "It shows bias by using a harsh and condemning tone." },
+      { "text": "It relies only on statistical data to prove the point." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which of the following is a fact from the passage?<br><p style='font-size:1.8rem;'>“Climate change is the greatest challenge of our age, threatening to destabilise ecosystems and human societies alike. Scientists have recorded that global temperatures have risen by about 1.1 degrees Celsius since the late 19th century. Although activists warn of impending catastrophe, some critics argue that the situation has been exaggerated for political purposes.”</p>"
+    ],
+    "options": [
+      { "text": "Climate change is the greatest challenge of our age." },
+      { "text": "Scientists have recorded a 1.1°C rise since the 19th century." },
+      { "text": "Activists exaggerate the situation for political purposes." },
+      { "text": "Climate change threatens to destabilise human societies." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What makes this passage biased?<br><p style='font-size:1.8rem;'>“The industrial revolution created smoke-filled cities where workers slaved endlessly in factories. Children were robbed of education, families lived in cramped conditions, and disease spread unchecked. There was nothing beneficial in this so-called revolution, which brought only suffering and degradation to society as a whole.”</p>"
+    ],
+    "options": [
+      { "text": "It highlights only negative consequences while ignoring potential benefits." },
+      { "text": "It presents a balanced perspective by weighing pros and cons." },
+      { "text": "It uses only factual evidence without interpretation." },
+      { "text": "It avoids emotionally charged or exaggerated language." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which of the following is a fact from the passage?<br><p style='font-size:1.8rem;'>“In 1969, the Apollo 11 mission successfully landed humans on the Moon, with Neil Armstrong and Buzz Aldrin stepping onto the lunar surface. Millions watched the broadcast live on television, marking a historic milestone in space exploration. Some people later questioned whether the landing had truly occurred, suggesting conspiracy theories without credible evidence.”</p>"
+    ],
+    "options": [
+      { "text": "Millions believed the Moon landing never happened." },
+      { "text": "Some people questioned whether the landing occurred." },
+      { "text": "The Moon landing was a staged conspiracy." },
+      { "text": "Apollo 11 successfully landed humans on the Moon in 1969." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which statement is an opinion?<br><p style='font-size:1.8rem;'>“The invention of the internet has reshaped communication and knowledge-sharing across the globe. Yet the internet is also the most dangerous invention of the modern age, allowing harmful ideas, misinformation, and addiction to spread faster than any government can control. Without strong regulation, the internet will continue to destroy the very societies it once promised to connect.”</p>"
+    ],
+    "options": [
+      { "text": "The internet has reshaped global communication." },
+      { "text": "Harmful ideas can spread online quickly." },
+      { "text": "The internet is the most dangerous invention of the modern age." },
+      { "text": "Governments cannot control all online information." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Why is this passage biased?<br><p style='font-size:1.8rem;'>“The so-called environmental activists flooded the streets with their hysterical chants and childish posters. Instead of proposing realistic solutions, they wasted time blocking traffic and annoying ordinary citizens. Their protests achieved nothing except creating chaos, showing once again that their movement is based on emotional outbursts rather than serious ideas.”</p>"
+    ],
+    "options": [
+      { "text": "It neutrally reports on an environmental protest." },
+      { "text": "It relies on loaded, insulting language to discredit activists." },
+      { "text": "It provides balanced coverage of the protest’s strengths and weaknesses." },
+      { "text": "It is based on statistical evidence rather than emotion." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which is a fact from the passage?<br><p style='font-size:1.8rem;'>“During the Black Death of the 14th century, Europe’s population declined by nearly one-third due to plague-related deaths. Entire villages disappeared, economies collapsed, and families were torn apart. The plague was a punishment from God, and its horrors revealed the moral corruption of medieval society.”</p>"
+    ],
+    "options": [
+      { "text": "Europe’s population declined by nearly one-third." },
+      { "text": "The plague was a punishment from God." },
+      { "text": "Medieval society was morally corrupt." },
+      { "text": "Families were torn apart as punishment." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "What makes this passage biased?<br><p style='font-size:1.8rem;'>“Colonial expansion brought only devastation. Indigenous peoples lost their lands, cultures were destroyed, and millions suffered under oppression. Colonisation produced nothing but exploitation and misery, serving solely the greed of foreign powers. Any claim that it contributed to progress is a falsehood meant to disguise its brutal history.”</p>"
+    ],
+    "options": [
+      { "text": "It includes both positive and negative effects of colonial expansion." },
+      { "text": "It frames colonisation entirely negatively, omitting potential benefits." },
+      { "text": "It provides evidence from multiple historical perspectives." },
+      { "text": "It avoids emotionally loaded descriptions of colonisation." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "What does the word <strong>discern</strong> mean?"
+    ],
+    "options": [
+      { "text": "To rejoice greatly in triumph" },
+      { "text": "To detect or recognise something clearly" },
+      { "text": "To hesitate or act without confidence" },
+      { "text": "To have a natural tendency toward something" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Complete the following sentence with the correct word:<br><em>Despite the heavy fog, the sailor could still ______ the faint outline of the approaching coastline.</em>"
+    ],
+    "options": [
+      { "text": "berth" },
+      { "text": "discern" },
+      { "text": "exult" },
+      { "text": "inclination" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "What does the word <strong>berth</strong> most closely mean?"
+    ],
+    "options": [
+      { "text": "A tendency or preference" },
+      { "text": "To celebrate with joy" },
+      { "text": "To act without confidence or certainty" },
+      { "text": "A place to dock a ship or a sleeping space on a vessel" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Complete the following sentence with the correct word:<br><em>She walked ______ toward the stage, unsure whether she truly wanted to speak in front of such a large audience.</em>"
+    ],
+    "options": [
+      { "text": "exult" },
+      { "text": "inclination" },
+      { "text": "irresolutely" },
+      { "text": "discern" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the following sentence with the correct word:<br><em>After the team scored the winning goal in the final seconds, the crowd began to ______ with unrestrained joy.</em>"
+    ],
+    "options": [
+      { "text": "exult" },
+      { "text": "discern" },
+      { "text": "inclination" },
+      { "text": "berth" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
